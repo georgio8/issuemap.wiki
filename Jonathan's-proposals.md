@@ -1,3 +1,4 @@
+## [from msg dated 18-3-16]
 To summarise where we were up to:
 I'm still keen to be able to use different categories for the filtertag1=true and false sections of menu1 - ie. use filtertag1 in one menu, with separate categories for its upper and lower sections. A workaround could be to disable the filtertag1=false items and use secondmenu=true, which isn't the behaviour you get from filtertag1=none
 Ideally I would also be able to specify the colours for each category.
@@ -57,3 +58,9 @@ I appreciate similar would already be possible if a slider controlled a variable
 I suspect not all of this message will makes sense so am willing to chat through anything you're not able to decipher, or are not sure about.
 
 ps I notice the API 'Other' request got a prompt fix in github - I'm now even more keen for them to push recent changes through to master!
+## [Wahaca discussion 7-4-16]
+* Would like the second menu to be related to a separate set of tags, e.g. using parameters:
+ * menu/filter=xxx _or_ menu/filternot=yyy
+ * menu1tags -> as now
+ * menu1tags1 -> just the tags for the upper part of menu1
+ * menu1tags2 -> use for the lower part of menu1 (or ommit the lower part if no instances of the tags)
